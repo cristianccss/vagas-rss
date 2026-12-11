@@ -2,8 +2,11 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Vagas – CIEE SC (Gupy)</title><link>https://cieesc.gupy.io/</link>
 <description>Vagas – CIEE SC (Gupy) – atualizado automaticamente</description>
-<language>pt-br</language><lastBuildDate>Fri, 11 Dec 2026 05:50:04 +0000</lastBuildDate><ttl>120</ttl>
+<language>pt-br</language><lastBuildDate>Fri, 11 Dec 2026 23:22:46 +0000</lastBuildDate><ttl>120</ttl>
 <atom:link href="https://cristianccss.github.io/vagas-rss/cieesc.xml" rel="self" type="application/rss+xml"/>
+<item><title>EDUCADOR(A) -32h - BIGUAÇU E GOVERNADOR CELSO RAMOS</title><link>https://cieesc.gupy.io/jobs/13022979</link><guid isPermaLink="false">cieesc-13022979</guid><pubDate>Fri, 11 Dec 2026 23:22:39 +0000</pubDate><category>CIEE SC (Gupy)</category><description>São José · vacancy_type_effective</description></item>
+<item><title>EDUCADOR(A) - 24h - CAÇADOR</title><link>https://cieesc.gupy.io/jobs/13022881</link><guid isPermaLink="false">cieesc-13022881</guid><pubDate>Fri, 11 Dec 2026 23:22:39 +0000</pubDate><category>CIEE SC (Gupy)</category><description>Caçador · vacancy_type_effective</description></item>
+<item><title>EDUCADOR(A) - 32h - VIDEIRA</title><link>https://cieesc.gupy.io/jobs/13022549</link><guid isPermaLink="false">cieesc-13022549</guid><pubDate>Fri, 11 Dec 2026 23:22:39 +0000</pubDate><category>CIEE SC (Gupy)</category><description>Videira · vacancy_type_effective</description></item>
 <item><title>AUXILIAR DE DEPARTAMENTO PESSOAL</title><link>https://cieesc.gupy.io/jobs/12764393</link><guid isPermaLink="false">cieesc-12764393</guid><pubDate>Tue, 08 Dec 2026 04:20:31 +0000</pubDate><category>CIEE SC (Gupy)</category><description>Florianópolis · vacancy_type_effective</description></item>
 <item><title>EDUCADOR(A) -20h - ITAPIRANGA - SMO</title><link>https://cieesc.gupy.io/jobs/12962045</link><guid isPermaLink="false">cieesc-12962045</guid><pubDate>Tue, 01 Dec 2026 15:59:45 +0000</pubDate><category>CIEE SC (Gupy)</category><description>Itapiranga · vacancy_type_effective</description></item>
 </channel></rss>
